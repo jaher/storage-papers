@@ -31,5 +31,5 @@ Every paper carries an Importance score for a reader working through data storag
 
 ## Stats
 
-- 359 papers across 10 topics as of 2026-12-03
-- 185 PDFs in papers/ (arXiv papers only; venue papers link to their open-access source)
+- 366 papers across 10 topics as of 2026-12-04
+- 192 PDFs in papers/ (arXiv papers only; venue papers link to their open-access source)
