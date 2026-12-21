@@ -9,10 +9,10 @@ A living collection of data storage research papers, organized by topic: distrib
 - [Consensus, Replication & Distributed Transactions](topics/consensus-replication.md) — Consensus and replication: Lamport clocks, Paxos, Raft, BFT, Spanner, and geo-distributed transactions. (31 papers)
 - [Erasure Coding, Durability & Repair](topics/erasure-coding.md) — Erasure coding and durability: Reed-Solomon, RAID, regenerating codes, LRC, and field studies of disk and data corruption. (21 papers)
 - [Flash / SSD / NVMe](topics/flash-ssd-nvme.md) — Flash storage: FTLs, write amplification, ZNS, open-channel SSDs, SPDK, NVMe-oF, and SSD field studies. (44 papers)
-- [Caching, Tiering & Memory Hierarchy](topics/caching-tiering.md) — Caching and tiering: replacement policies, memcached at scale, hybrid DRAM/SSD caches, and burst buffers. (77 papers)
-- [Cloud, Block & Disaggregated Storage](topics/cloud-block-disaggregated.md) — Cloud and disaggregated storage: Azure Storage, RDMA far memory, CXL memory pooling, and serverless storage. (33 papers)
-- [Storage Engines, Indexing & Persistent Memory](topics/storage-engines-persistent-memory.md) — Storage engines and persistent memory: B-trees, latch-free indexes, PM filesystems, and near-data processing. (32 papers)
-- [Vector Search Indexes](topics/vector-search-indexes.md) — Graph and partition-based approximate nearest neighbor indexes and vector quantization: HNSW, DiskANN, Faiss, ScaNN, and the quantizers behind them. (42 papers)
+- [Caching, Tiering & Memory Hierarchy](topics/caching-tiering.md) — Caching and tiering: replacement policies, memcached at scale, hybrid DRAM/SSD caches, and burst buffers. (81 papers)
+- [Cloud, Block & Disaggregated Storage](topics/cloud-block-disaggregated.md) — Cloud and disaggregated storage: Azure Storage, RDMA far memory, CXL memory pooling, and serverless storage. (35 papers)
+- [Storage Engines, Indexing & Persistent Memory](topics/storage-engines-persistent-memory.md) — Storage engines and persistent memory: B-trees, latch-free indexes, PM filesystems, and near-data processing. (33 papers)
+- [Vector Search Indexes](topics/vector-search-indexes.md) — Graph and partition-based approximate nearest neighbor indexes and vector quantization: HNSW, DiskANN, Faiss, ScaNN, and the quantizers behind them. (43 papers)
 - [Recent Work 2023–2026](topics/recent-work.md) — Recent storage work (2023–2026) from arXiv and OSDI/SOSP/FAST/NSDI/ATC proceedings, newest first within each tier. (135 papers)
 
 ## Adding papers
@@ -31,5 +31,5 @@ Every paper carries an Importance score for a reader working through data storag
 
 ## Stats
 
-- 470 papers across 10 topics as of 2026-12-20
-- 290 PDFs in papers/ (arXiv papers only; venue papers link to their open-access source)
+- 478 papers across 10 topics as of 2026-12-21
+- 298 PDFs in papers/ (arXiv papers only; venue papers link to their open-access source)
