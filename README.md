@@ -4,15 +4,15 @@ A living collection of data storage research papers, organized by topic: distrib
 
 ## Topics
 
-- [Distributed Filesystems & Object Storage](topics/distributed-filesystems.md) — Distributed filesystems and object stores: GFS, HDFS, Ceph, photo and warm BLOB storage, and metadata scaling. (33 papers)
+- [Distributed Filesystems & Object Storage](topics/distributed-filesystems.md) — Distributed filesystems and object stores: GFS, HDFS, Ceph, photo and warm BLOB storage, and metadata scaling. (34 papers)
 - [Key-Value Stores & LSM Trees](topics/key-value-lsm.md) — Key-value stores and LSM-trees: Dynamo, Bigtable, Cassandra, LevelDB/RocksDB lineage, learned indexes, and compaction design. (25 papers)
-- [Consensus, Replication & Distributed Transactions](topics/consensus-replication.md) — Consensus and replication: Lamport clocks, Paxos, Raft, BFT, Spanner, and geo-distributed transactions. (31 papers)
+- [Consensus, Replication & Distributed Transactions](topics/consensus-replication.md) — Consensus and replication: Lamport clocks, Paxos, Raft, BFT, Spanner, and geo-distributed transactions. (33 papers)
 - [Erasure Coding, Durability & Repair](topics/erasure-coding.md) — Erasure coding and durability: Reed-Solomon, RAID, regenerating codes, LRC, and field studies of disk and data corruption. (22 papers)
-- [Flash / SSD / NVMe](topics/flash-ssd-nvme.md) — Flash storage: FTLs, write amplification, ZNS, open-channel SSDs, SPDK, NVMe-oF, and SSD field studies. (49 papers)
-- [Caching, Tiering & Memory Hierarchy](topics/caching-tiering.md) — Caching and tiering: replacement policies, memcached at scale, hybrid DRAM/SSD caches, and burst buffers. (110 papers)
+- [Flash / SSD / NVMe](topics/flash-ssd-nvme.md) — Flash storage: FTLs, write amplification, ZNS, open-channel SSDs, SPDK, NVMe-oF, and SSD field studies. (50 papers)
+- [Caching, Tiering & Memory Hierarchy](topics/caching-tiering.md) — Caching and tiering: replacement policies, memcached at scale, hybrid DRAM/SSD caches, and burst buffers. (112 papers)
 - [Cloud, Block & Disaggregated Storage](topics/cloud-block-disaggregated.md) — Cloud and disaggregated storage: Azure Storage, RDMA far memory, CXL memory pooling, and serverless storage. (38 papers)
-- [Storage Engines, Indexing & Persistent Memory](topics/storage-engines-persistent-memory.md) — Storage engines and persistent memory: B-trees, latch-free indexes, PM filesystems, and near-data processing. (35 papers)
-- [Vector Search Indexes](topics/vector-search-indexes.md) — Graph and partition-based approximate nearest neighbor indexes and vector quantization: HNSW, DiskANN, Faiss, ScaNN, and the quantizers behind them. (46 papers)
+- [Storage Engines, Indexing & Persistent Memory](topics/storage-engines-persistent-memory.md) — Storage engines and persistent memory: B-trees, latch-free indexes, PM filesystems, and near-data processing. (37 papers)
+- [Vector Search Indexes](topics/vector-search-indexes.md) — Graph and partition-based approximate nearest neighbor indexes and vector quantization: HNSW, DiskANN, Faiss, ScaNN, and the quantizers behind them. (48 papers)
 - [Recent Work 2023–2026](topics/recent-work.md) — Recent storage work (2023–2026) from arXiv and OSDI/SOSP/FAST/NSDI/ATC proceedings, newest first within each tier. (136 papers)
 
 ## Adding papers
@@ -31,5 +31,5 @@ Every paper carries an Importance score for a reader working through data storag
 
 ## Stats
 
-- 525 papers across 10 topics as of 2026-12-31
-- 343 PDFs in papers/ (arXiv papers only; venue papers link to their open-access source)
+- 535 papers across 10 topics as of 2027-01-01
+- 353 PDFs in papers/ (arXiv papers only; venue papers link to their open-access source)
